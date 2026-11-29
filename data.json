@@ -1,5 +1,5 @@
 {
-  "updated": "04:01:15",
+  "updated": "09:43:33",
   "news": {
     "wemade": [
       {
@@ -17,13 +17,6 @@
         "description": "위메이드, 글로벌 최강 서버 결정전 ‘이미르컵 월드 챔피언십 시즌3’ 29일까지 진행&nbsp;&nbsp;워크투데이"
       },
       {
-        "title": "위메이드, 이미르컵 월드 챔피언십 시즌3 개막 - 베타뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRmY3UlU2Q0xqRWJLc05aSHE5VlNEZWlBcm1FYXc2WnBTOFZJT01oMFE4WFZHaWpMNk5RS1l3M0hzbHQxWVVGY3NWWHo2QzYxamt5cTNOUkh6a0ZQZkI1blNSRHA?oc=5",
-        "source": "베타뉴스",
-        "published": "Sat, 28 Nov 2026 05:46:19 GMT",
-        "description": "위메이드, 이미르컵 월드 챔피언십 시즌3 개막&nbsp;&nbsp;베타뉴스"
-      },
-      {
         "title": "위메이드, '이미르컵 월드 챔피언십 시즌3' 28일 개최 - 뉴스핌",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVU43cktRb1FZay13ZnAtVGdRbzhSb0Z5ZXZkZG50WXZSdW43MF96SHZ0a0tFQndzWjdpVHRmMWFZZWZ2M3VDeF9faU9kaW53RDNveVdNUWpKamNm?oc=5",
         "source": "뉴스핌",
@@ -36,6 +29,13 @@
         "source": "뉴스포스트",
         "published": "Fri, 27 Nov 2026 07:46:56 GMT",
         "description": "위메이드 '이미르컵 월드 챔피언십 시즌3' 28일 개막&nbsp;&nbsp;뉴스포스트"
+      },
+      {
+        "title": "위메이드, 이미르컵 월드 챔피언십 시즌3 개막 - 베타뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MRmY3UlU2Q0xqRWJLc05aSHE5VlNEZWlBcm1FYXc2WnBTOFZJT01oMFE4WFZHaWpMNk5RS1l3M0hzbHQxWVVGY3NWWHo2QzYxamt5cTNOUkh6a0ZQZkI1blNSRHA?oc=5",
+        "source": "베타뉴스",
+        "published": "Sat, 28 Nov 2026 05:46:19 GMT",
+        "description": "위메이드, 이미르컵 월드 챔피언십 시즌3 개막&nbsp;&nbsp;베타뉴스"
       },
       {
         "title": "9천200억 위메이드 매각, 중국계 인수 12월로 연기 - 연합뉴스",
@@ -73,8 +73,150 @@
         "description": "위메이드 이미르컵 월드 챔피언십 시즌3 개막 \"서버대전으로 세계 최강 가린다\"&nbsp;&nbsp;ER 이코노믹리뷰"
       }
     ],
-    "blockchain": [],
-    "aiit": [],
+    "blockchain": [
+      {
+        "title": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\" - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVFA4M2xoTG51MFI3Nk80ZGFveDBEZEZWQTBsTjdUZmxaZ2ZlQ2JFdkI5dWxxZ2VWWGVaMkdZeThZU0xlM042VzZieXAtOFFCUlhOdXVYMlZFNEk?oc=5",
+        "source": "연합뉴스",
+        "published": "Sat, 28 Nov 2026 23:30:00 GMT",
+        "description": "가상자산 거래계정 1천만 시대…\"공정 유지 속 세계 경쟁력도\"&nbsp;&nbsp;연합뉴스"
+      },
+      {
+        "title": "[크립토리뷰] 아라코어, 美 유틸라와 스테이블코인 결제·정산 기술 및 사업 협력(11월4주차) - 더구루",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZTEFxbGZMdWV1c2R5Q3lFZ0E3ZWk0VVJhZElmN0o2NU1nVlFCX2VJZndPT2JRalBDd3E1MGJyMEdnUzJ1TU9xNUpzS0pHalN3T3RNLVZZd0ItSk4tNXdTUmZuOA?oc=5",
+        "source": "더구루",
+        "published": "Sat, 28 Nov 2026 20:30:12 GMT",
+        "description": "[크립토리뷰] 아라코어, 美 유틸라와 스테이블코인 결제·정산 기술 및 사업 협력(11월4주차)&nbsp;&nbsp;더구루"
+      },
+      {
+        "title": "[디지털애셋]3년5개월 ‘뜸들인‘ 디지털자산법 윤곽 - 뉴스토마토",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DcVpqNGhic3YzLVBFNExCN3h4Y0FvQUw3bzJZa05ueXB6UXQycWdKSDJ1OG5KQkdMblVPbUIyak5ld2tsY1pyN21yeGtxaEh3SEZtS0lkLWx2V0RHLVU4Tg?oc=5",
+        "source": "뉴스토마토",
+        "published": "Sun, 29 Nov 2026 00:00:00 GMT",
+        "description": "[디지털애셋]3년5개월 ‘뜸들인‘ 디지털자산법 윤곽&nbsp;&nbsp;뉴스토마토"
+      },
+      {
+        "title": "디지털자산기본법 첫발부터 난항…거래소 지분 제한 쟁점 - 매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSU2xFWnRIdVVrSFhWTS0wY3g1Y2xSOEdNOVFmdDM0cGxfNGl1R3M3Y2xnZFFEUTBmTVl3M1BxelVXNXdWaEo4cV9jR29Kc0F5WHc?oc=5",
+        "source": "매일경제 마켓",
+        "published": "Sat, 28 Nov 2026 21:45:00 GMT",
+        "description": "디지털자산기본법 첫발부터 난항…거래소 지분 제한 쟁점&nbsp;&nbsp;매일경제 마켓"
+      },
+      {
+        "title": "디지털자산 해킹 피해 12조 원…금융보안원 “선제적 안전장치 마련해야” - 이코노미톡뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRVFOTnh3Wmgyd0J4MnFsT25PZjdYbThmallsX1h6VThBbEdHM2NTc3pyZmVXZTJaVmpDOWRKZ1ZaWEotd1J2aVdvdGVjZkxwTFdmTC1oZUh1SXpFdDMyWXFfRlN6b1JSVWNrQ3R3?oc=5",
+        "source": "이코노미톡뉴스",
+        "published": "Sat, 28 Nov 2026 22:30:00 GMT",
+        "description": "디지털자산 해킹 피해 12조 원…금융보안원 “선제적 안전장치 마련해야”&nbsp;&nbsp;이코노미톡뉴스"
+      },
+      {
+        "title": "전통 금융, 가상자산 진출 쉬워진다…'금가분리' 완화 본격화 - 뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83Y2xNTXMzYmJBWktTVlBkaDM0cDBZdU1NYUtzRlItLV95OXFhNzhvQ2NKQlVOYzZWRl9tWlRnak81Z2xkRTBPVmFlSldlelpsRVl5OXN4VVpvR2RfMmtBX3hoWmNuQQ?oc=5",
+        "source": "뉴스1",
+        "published": "Sat, 28 Nov 2026 21:05:00 GMT",
+        "description": "전통 금융, 가상자산 진출 쉬워진다…'금가분리' 완화 본격화&nbsp;&nbsp;뉴스1"
+      },
+      {
+        "title": "[시세] 리플(XRP) 0.94% 내린 0.9391달러…0.9000달러 지킬까 - 코인리더스",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9hZnRxc1ZDSXh4SkpRNXo0NGF3dmpEQm84emVOUjJwUHZYMHpHRDl0cFlWR2s3T3ktSTdtRFpvamhWY2ZCY3ZxdzBn?oc=5",
+        "source": "코인리더스",
+        "published": "Sun, 29 Nov 2026 00:07:17 GMT",
+        "description": "[시세] 리플(XRP) 0.94% 내린 0.9391달러…0.9000달러 지킬까&nbsp;&nbsp;코인리더스"
+      },
+      {
+        "title": "라트비아 중앙은행, 2027년 토큰화 채권 및 국가 비트코인 보유 논의 진정 - CoinDesk",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSFVVczZwUVlvbmpnYUwyQzl3Wm5nM19MZlQ3enY5ZXM0N0haZWE0Wkg3TDFCbHNaRXBhVklmSEdkeXVrZ3RqTG1zRnMyVFNFOER1TVV6aXZRNWsyRFFnMDVOWUNteDNYUlNXTVJDZTBhWlVwMFpleFJ5UVpkMjA4LWszNWduczFUd2FLck5DRFBsaUE5STQyam1TRVR4ZURjcW5lQkFOQ0lRQU1hRU8tWUJoOFBlWmppMjNDR1c5cHYwZERwc09vV2pFOXRYdVFwaDhMbGZEZU5WZw?oc=5",
+        "source": "CoinDesk",
+        "published": "Sat, 28 Nov 2026 19:06:11 GMT",
+        "description": "라트비아 중앙은행, 2027년 토큰화 채권 및 국가 비트코인 보유 논의 진정&nbsp;&nbsp;CoinDesk"
+      },
+      {
+        "title": "트럼프 일가 ‘월드 리버티’ 코인 하루 새 반토막 - 경북매일",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IWUg4Qk5oRGo0OEtDaEFfYlJTZ0FEd1JlUVowWFVzLUJtNkpRUHRuZjkxblh5LUk5N3RLRXN6bWFqWk4wd21DMHFhSXMzb0tudG5rYUp5QXFuUQ?oc=5",
+        "source": "경북매일",
+        "published": "Sat, 28 Nov 2026 20:39:00 GMT",
+        "description": "트럼프 일가 ‘월드 리버티’ 코인 하루 새 반토막&nbsp;&nbsp;경북매일"
+      },
+      {
+        "title": "‘은행 주도’ 원화 코인 길 열렸다... 정부, 9년 만에 국내 발행 추진 - 조선일보",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTJUdTF2LWdveWJ0dWNVbHZxamlQaURUZE5YZDU3QnQ1NnpmUUFBcHhCR0ljNm5HRzJiQ2NaUmdxY3k3YUNERWF5S0lKcU9JblQ4U2dJUmFkaWNnRU1Qcl9WX0VHQXV4dUFfRmRPdS0tSnJzUWRFcWtKRWlPbE1kay1KbXF6czRZdjhwRU1R?oc=5",
+        "source": "조선일보",
+        "published": "Tue, 24 Nov 2026 06:09:08 GMT",
+        "description": "‘은행 주도’ 원화 코인 길 열렸다... 정부, 9년 만에 국내 발행 추진&nbsp;&nbsp;조선일보"
+      }
+    ],
+    "aiit": [
+      {
+        "title": "﻿AI가 뺄셈을 배웠다﻿ [정원훈의 AI 트렌드] - IT조선",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZcUVNMjFfN1V3Mmc4eUpCeDU2MDBsSnZUV05xT1daRDg1ZXlaNUlLOGM4Wno1Y3FEY2JHQ2dqYVF5a25fOHhqa3dESldldFRpN3lXc3llRVpnRlc1cWNmSnFXbEtUX1hhSTZtVnBQTkrSAXRBVV95cUxPTmFuRndhVVhKSGF1Mnc2dnY0OUhzMUVjQ2V5dnhCbmJ1STdkNHB1NEVybk9mVnYyYkZBYkdnWjRmOENFTmhEMzgtUEFCeGNpLUpXTW1la2hSYm92ZWRpVG8yNVgxSV9RT3V0My1XV2ZZUjM5NA?oc=5",
+        "source": "IT조선",
+        "published": "Thu, 26 Nov 2026 21:30:00 GMT",
+        "description": "﻿AI가 뺄셈을 배웠다﻿ [정원훈의 AI 트렌드]&nbsp;&nbsp;IT조선"
+      },
+      {
+        "title": "함양군, 공무원 30여 명 대상 인공지능(AI) 트렌드 특강 개최 - 한국사회복지저널",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDMUFsLVdsU2hVR3ktSUJzN1U0QnA5R3RQa1VzM1U5cW9FWkZjLXhIVUdCcjhmcHR2Q002Y1VIZ1RQOXk3cHZ4dldOT0JhcHJMUk9EOUViWEJuU1hWYmlqaTZ4cUpOSnhIcXJNRA?oc=5",
+        "source": "한국사회복지저널",
+        "published": "Fri, 27 Nov 2026 06:06:57 GMT",
+        "description": "함양군, 공무원 30여 명 대상 인공지능(AI) 트렌드 특강 개최&nbsp;&nbsp;한국사회복지저널"
+      },
+      {
+        "title": "\"AI가 추천한 제품 샀어요\"…생성형 AI 이용자 절반이 구매 경험 - 머니투데이 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtV19FYW5hcDBfX1U0SlJsT1EzcUEyZWhQczBtZUxvbFRUQndrczVnd2x1T2pxcjZFTkJVUWt2eHktU1FjcDBXaXpvNFFxeEp4bXZhaEdoZUFNbUZhVEVwNVBnSDRGSFoxTUhfa9IBbEFVX3lxTFAtV19FYW5hcDBfX1U0SlJsT1EzcUEyZWhQczBtZUxvbFRUQndrczVnd2x1T2pxcjZFTkJVUWt2eHktU1FjcDBXaXpvNFFxeEp4bXZhaEdoZUFNbUZhVEVwNVBnSDRGSFoxTUhfaw?oc=5",
+        "source": "머니투데이",
+        "published": "Fri, 27 Nov 2026 02:06:56 GMT",
+        "description": "\"AI가 추천한 제품 샀어요\"…생성형 AI 이용자 절반이 구매 경험 - 머니투데이&nbsp;&nbsp;머니투데이"
+      },
+      {
+        "title": "AI가 대신할 수 없는 일의 기본기 - 브런치",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xa1puWDd0ZGxEVUV4cWFUazJKNHBMczltRnphLVBlNWN5SG1yUkhDTTNIZjluR0VIcGVMYkozUE5GaTVUcjBFMnJzZ1ZPS0tibGRsekRKSkZndw?oc=5",
+        "source": "브런치",
+        "published": "Sat, 28 Nov 2026 09:33:54 GMT",
+        "description": "AI가 대신할 수 없는 일의 기본기&nbsp;&nbsp;브런치"
+      },
+      {
+        "title": "함양군, 공무원 인공지능(AI) 트렌드 특강 실시 - 미디어투데이",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsTFB2aVJhWElhSVc1b25tdFJXMmdMcC1WYndZQ21kTmlvN19xbmJGWmtDSlFLQWFHX2pCTUYzZDRrNC1HM2RQMXpB?oc=5",
+        "source": "미디어투데이",
+        "published": "Fri, 27 Nov 2026 05:52:00 GMT",
+        "description": "함양군, 공무원 인공지능(AI) 트렌드 특강 실시&nbsp;&nbsp;미디어투데이"
+      },
+      {
+        "title": "섬산련, AI시대의 소비 변화와 2027년 패션트렌드 조망 - 국제섬유신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vZ3VvOVVJclR5dlhLd3JnMTRYUmpZMEpPU1lZaV9Od05hZ21mdnV1QXpsOFJhc3pfLXB3cWJHTGMwQU5OS1NKTXRYakVMYlJMSGhrWmN0V0l4ZGVCZ0xQOVFnVGtiTDA?oc=5",
+        "source": "국제섬유신문",
+        "published": "Fri, 27 Nov 2026 01:55:00 GMT",
+        "description": "섬산련, AI시대의 소비 변화와 2027년 패션트렌드 조망&nbsp;&nbsp;국제섬유신문"
+      },
+      {
+        "title": "[AI 소식] “2명 중 1명은 AI 추천 상품 구매“⋯CJ메조미디어, 트렌드 리포트 발행 外 - 브릿지경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SOEpaX0FacThMTFVnUzFyNHd5enQ0Q1oxalVmb0NHQUdyZUJwNUVmdlh5VHRDR3pSR2laSEM4dVRqdVdteHVDNkhEQzlmMnFIZFJTRGczQ0NSQQ?oc=5",
+        "source": "브릿지경제",
+        "published": "Fri, 27 Nov 2026 01:45:00 GMT",
+        "description": "[AI 소식] “2명 중 1명은 AI 추천 상품 구매“⋯CJ메조미디어, 트렌드 리포트 발행 外&nbsp;&nbsp;브릿지경제"
+      },
+      {
+        "title": "[TBWA 디지털 마케팅] 구글 AI 모드 광고 확대, 대화형 검색이 바꾼 탐색 경험 - www.mobiinside.co.kr",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0g4YXpVQU5aX25aVVFzUkRLZHlSSUdiR01ubkpRaTlVX3ZYSFFaWHJadkh1YkFXZ2gtZ0thWjlEdUhkQjJtVXpqVm0tTGNHdnVpX0VFTWozMVVTS2hLWExkM0stYm4xWDVXTEwxUVlISXVoTUtLNVhQdTNzbmhWR21MdHg2Q1Rj?oc=5",
+        "source": "www.mobiinside.co.kr",
+        "published": "Fri, 27 Nov 2026 07:28:42 GMT",
+        "description": "[TBWA 디지털 마케팅] 구글 AI 모드 광고 확대, 대화형 검색이 바꾼 탐색 경험&nbsp;&nbsp;www.mobiinside.co.kr"
+      },
+      {
+        "title": "[허프 트렌드] 챗봇과 대화만 하면 설득 당하는 소비자들 : 'AI 구매대행' 확산 속도가 생각보다 빠르다 - 허프포스트코리아",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93S0JzOGlPak55dHRfYXd6V1FJMmM2Mmd2RGpKZkpqZ3Y4d2R3ZzBaUjQwck15dm4yQzJnek1rWmJoS0dIRy1ZRGtldnpYVmxYbUFPRGZzTQ?oc=5",
+        "source": "허프포스트코리아",
+        "published": "Fri, 27 Nov 2026 05:13:47 GMT",
+        "description": "[허프 트렌드] 챗봇과 대화만 하면 설득 당하는 소비자들 : 'AI 구매대행' 확산 속도가 생각보다 빠르다&nbsp;&nbsp;허프포스트코리아"
+      },
+      {
+        "title": "아웃도어와 게이밍 경계 허문 헤드셋... 레이저 바라쿠다 V2 프로 [연중기획-IT트렌드 캐처] - 디지털포스트",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15cjU1S0FXeURJVTEtTGRHVnZRRmRiQndJNnpVSlNmMG9tcllHZ2MwVFJmWjVFcmhScU8zdVFFVXVJQ2VveERCU1JpZXY3blZoWV9jR0ZNVkRncGsxNE9NQU9rd25kaU5NY0xF?oc=5",
+        "source": "디지털포스트",
+        "published": "Fri, 27 Nov 2026 00:00:00 GMT",
+        "description": "아웃도어와 게이밍 경계 허문 헤드셋... 레이저 바라쿠다 V2 프로 [연중기획-IT트렌드 캐처]&nbsp;&nbsp;디지털포스트"
+      }
+    ],
     "clipping": [
       {
         "title": "사람 중심 콘텐츠, 브랜드워치 선정 2027년 디지털 마케팅 11대 트렌드 1위 차지 - 지디넷코리아",
@@ -82,6 +224,13 @@
         "source": "지디넷코리아",
         "published": "Tue, 24 Nov 2026 16:10:02 GMT",
         "description": "사람 중심 콘텐츠, 브랜드워치 선정 2027년 디지털 마케팅 11대 트렌드 1위 차지&nbsp;&nbsp;지디넷코리아"
+      },
+      {
+        "title": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정 - 매드클럽",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMTRBVWJKNmlhcm1obUh4c1VMMUFIbmJ4VFBjVnNiYlU1NGw0QjlaMHVrSmJKLXVKNVphQXZEbWZ3ckZKMkxObmpXb2NLaS1WaXYyeUZKR1FwMWtPcHNvTTdHbF8tanFULWfSAW5BVV95cUxPc0FNbXBfNGEzM2NoRHBVajc4YjFibUEybmYzaTNPcW5YZjZSMV9YcmxwbFd2N3lqLVJPZFpXR3dSUy1kU1BtRnF6RlNEc3hLZ2wzck0yZC1ER013YWVjWDF5R2d0a09CQ0lQemdNUQ?oc=5",
+        "source": "매드클럽",
+        "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+        "description": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정&nbsp;&nbsp;매드클럽"
       },
       {
         "title": "[광고로 보는 브랜드 (142)] 삼성전자 vs LG전자- 가전 구독의 승자는? - 네이버 프리미엄콘텐츠",
@@ -103,13 +252,6 @@
         "source": "반론보도닷컴",
         "published": "Fri, 27 Nov 2026 05:26:16 GMT",
         "description": "[화제의 옥외광고] 도심 덮은 라임색 '신경 꺼' 문구...통신 브랜드 '냅냅' 이색 캠페인&nbsp;&nbsp;반론보도닷컴"
-      },
-      {
-        "title": "크리에이터 마케팅 예산 44%가 유료 광고에… 협찬 게시물 넘어 광고·콘텐츠 제작으로 확대 - 매드타임스",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13cVpSNWYzS2U1RGxkMkdpbnBXZzBBNUY2NHVDWkhiakRYY0gyWkt2VjZvLXJPbWFEd0FGNmxPVU1tU2FPRzU5b0RLOXVUcWhaakphZ0RBdWdFYVg3OEtYajFpUWpJNzFycXVQeA?oc=5",
-        "source": "매드타임스",
-        "published": "Fri, 27 Nov 2026 15:00:00 GMT",
-        "description": "크리에이터 마케팅 예산 44%가 유료 광고에… 협찬 게시물 넘어 광고·콘텐츠 제작으로 확대&nbsp;&nbsp;매드타임스"
       }
     ],
     "marketing": [
@@ -119,6 +261,13 @@
         "source": "지디넷코리아",
         "published": "Tue, 24 Nov 2026 16:10:02 GMT",
         "description": "사람 중심 콘텐츠, 브랜드워치 선정 2027년 디지털 마케팅 11대 트렌드 1위 차지&nbsp;&nbsp;지디넷코리아"
+      },
+      {
+        "title": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정 - 매드클럽",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMTRBVWJKNmlhcm1obUh4c1VMMUFIbmJ4VFBjVnNiYlU1NGw0QjlaMHVrSmJKLXVKNVphQXZEbWZ3ckZKMkxObmpXb2NLaS1WaXYyeUZKR1FwMWtPcHNvTTdHbF8tanFULWfSAW5BVV95cUxPc0FNbXBfNGEzM2NoRHBVajc4YjFibUEybmYzaTNPcW5YZjZSMV9YcmxwbFd2N3lqLVJPZFpXR3dSUy1kU1BtRnF6RlNEc3hLZ2wzck0yZC1ER013YWVjWDF5R2d0a09CQ0lQemdNUQ?oc=5",
+        "source": "매드클럽",
+        "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+        "description": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정&nbsp;&nbsp;매드클럽"
       },
       {
         "title": "\"그냥 30년차 현역입니다\"…톱스타 밀어낸 '광고 모델' 정체 [트렌드+] - 한국경제",
@@ -163,25 +312,18 @@
         "description": "[신간] AI 패러독스&nbsp;&nbsp;투데이신문"
       },
       {
+        "title": "\"85%가 상품 탐색·구매 과정에서 생성형 AI 활용, AI 추천 제품 구매 경험도 50%\" - 브랜드브리프",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnMDl5Z0FNS1Nia2R5SndWNUsxSzRxYXFUNFRyaVpjZHBiQ2VhUUNCcEJMM2NVc0RmYlpLT0NHN1dTS3dtU3lwczIyN01Ma0NMTHY2dW5lQVM1NE04c2gxUlZmNjlScDUtdEdlRFdWZEFwOWs5TU9aM0kwNUJqZw?oc=5",
+        "source": "브랜드브리프",
+        "published": "Fri, 27 Nov 2026 04:46:00 GMT",
+        "description": "\"85%가 상품 탐색·구매 과정에서 생성형 AI 활용, AI 추천 제품 구매 경험도 50%\"&nbsp;&nbsp;브랜드브리프"
+      },
+      {
         "title": "광주창조경제혁신센터, '11월 광주창업포럼 x G-IN 인사이트 데이' 성료 - 전자신문",
         "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HbWFmUTlVWGRzd05BRzZyODVYcHFXYjNueDJTSDhCVWxxcE1pOHdUZ2l0OXBrbFVDQURNSTlHS1ZOWU1PNkxScjFzQS1Ldw?oc=5",
         "source": "전자신문",
         "published": "Thu, 26 Nov 2026 01:12:57 GMT",
         "description": "광주창조경제혁신센터, '11월 광주창업포럼 x G-IN 인사이트 데이' 성료&nbsp;&nbsp;전자신문"
-      },
-      {
-        "title": "이노션, 2026 유튜브 웍스 어워드 'Best Agency Partner' 수상 - 브랜드브리프",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OLV9nby1ra1JNN0RDZ0pKYUJrSmJJa2NoZW4yQXREQnJvT21NQzJmbk5OSi0xUV9OSzFHN1BqZ25QRzFSdzVlTFJUVDE0VVlMTkVHdllOU2NLYzRMQXROQ3lPXzJOZDZlSWxjdlNrMDZtOWJxMWppdTZ3MjdGQQ?oc=5",
-        "source": "브랜드브리프",
-        "published": "Mon, 23 Nov 2026 02:34:19 GMT",
-        "description": "이노션, 2026 유튜브 웍스 어워드 'Best Agency Partner' 수상&nbsp;&nbsp;브랜드브리프"
-      },
-      {
-        "title": "비엔비엔, 통합 브랜드 커뮤니케이션 기업으로 도약 - 어패럴뉴스",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91WXlhYm83QmNOLXlrMUtkZG1faHVnLUhoY2VKS2diczd1Q0ZUQTk5VHhfRGo0Y3c2OHlBcHdadHhpNjZCUi1XclJ4QnFYWTVlemRfdnNMV1FXSmVPclNPYVBPcnEtYzRIQzNKamNUb2R1cy1oMVpF?oc=5",
-        "source": "어패럴뉴스",
-        "published": "Fri, 27 Nov 2026 02:48:11 GMT",
-        "description": "비엔비엔, 통합 브랜드 커뮤니케이션 기업으로 도약&nbsp;&nbsp;어패럴뉴스"
       }
     ],
     "brand_global": [
@@ -214,20 +356,6 @@
         "description": "Petco and Ollie Chase a $165B Market With Wedding Meals and Turkey Dinners&nbsp;&nbsp;DesignRush"
       },
       {
-        "title": "Best Alcohol Marketing Campaigns: 25 Cases, 1980 to 2026 - Everything-PR",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX0VBZXowcVNZbXlseWFxQ0VqLUt1REMxMjZ0ZmJ3WFMxNUxvbWNLdmVGampoT2tDVWZXWWdfN1FUT1dwWjhlSURHdDRnSDBhLVpLdmR0SDRyT1RrbDRDZXlGLW4yMmtHZ29zZV9aYk83NzRhOVNQaUF3cTBXbWQyUnBONDcwd1B1?oc=5",
-        "source": "Everything-PR",
-        "published": "Sat, 21 Nov 2026 19:20:34 GMT",
-        "description": "Best Alcohol Marketing Campaigns: 25 Cases, 1980 to 2026&nbsp;&nbsp;Everything-PR"
-      },
-      {
-        "title": "Creative Services Director - WDBJ7",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1UzBFT0JYS29RYkVMbUE5QjRnaFZ4emJzN1ZxOEV2S1JnZHllLTBqa0d0cC1jVU9PTTBCeG5EOGVjZzBmZmlwaW0waXFDb25WTzZnNmpWb1lTZkFEMHFZNXlqLUljWVZ5TU41UtIBgAFBVV95cUxNNWlKRUQ3X3AwWnBNNjNYX2JxaVczVWlOY3d4VGN3MzFpamFJajV5SHVxTHdIWl9zVTJjVmRwMWYxQXhielRmN2ZMWHVVX0loN3oyM2RySG12N0tYajg0cF9oNE5tRTRtZzc5ZWdmTlBQY0YxLW1DZ1V2eUhCcFdyTQ?oc=5",
-        "source": "WDBJ7",
-        "published": "Mon, 23 Nov 2026 16:10:00 GMT",
-        "description": "Creative Services Director&nbsp;&nbsp;WDBJ7"
-      },
-      {
         "title": "Scarlett Johansson Debuts As Hyundai's New Brand Voice 09/10/2026 - MediaPost",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56Q2ZqQVFqU3gyNFdDQmxGRHJRLU9OdE85OV9sVFdRSFZxMDVKV2Z3aU4wZEtZRVhnSWs3ZXZkUlE0NG9pdlFTX3M4VVpYY0ktWG9hcTYzazhvbDNKM21KUzVQYzQ4Vm9iTTV6VlBB?oc=5",
         "source": "MediaPost",
@@ -242,6 +370,13 @@
         "description": "Fast Company Honours HATCH and Peabody Essex Museum Partnership on 2026 Brands That Matter List — LBB&nbsp;&nbsp;LBB - Little Black Book"
       },
       {
+        "title": "Influencer Marketing Failures: Cases and What Went Wrong - Everything-PR",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkY3VEhHalNMSXpMT0oyOXdfUm9JYkNubWJLcTFaVlZGTVduNmcxQmpTbkg4a2lEVXRYaC1PVVR4TmMzbnotc3VZOVFuU2J3XzNCZ2JlaHdzbzlwVEVJTm0wYzZXbGFzbzhHYzZoTFlFbFRYYmtONnNjNnBySEVYM1ZyZlJ2d2NhTC1j?oc=5",
+        "source": "Everything-PR",
+        "published": "Thu, 26 Nov 2026 11:20:59 GMT",
+        "description": "Influencer Marketing Failures: Cases and What Went Wrong&nbsp;&nbsp;Everything-PR"
+      },
+      {
         "title": "XINNOVE Releases Editorial Review of 10 Social Media Agencies for Global Brands - The Detroit News",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNjlGdTN6TmVpTFY3aDhfTTNiVEh2Z1FwTGMtUzdaeTNoYlFjQzVyYUhmQUc0VzZRUlFoaW1VWXZHNTE3MVNRZVNMSXFXOERtMXcxazEtMU5UVHRjcnFhUTZPZDFsd0RtZ21RSEFEZUl3RmhuODFNQ3JBWUFjNWNIRWFsWUFfcjlWYUlqX183V04yR3ZFQnc4VTBnN0hEcnk0N0o2RGVFdVlUT0dFajBpQjVDVk56M3MwM3hOZ1BpcXR6S0FYeHphb3pZd3lCV3Za?oc=5",
         "source": "The Detroit News",
@@ -254,6 +389,13 @@
         "source": "MarTech",
         "published": "Wed, 25 Nov 2026 08:00:00 GMT",
         "description": "The latest AI-powered martech news and releases&nbsp;&nbsp;MarTech"
+      },
+      {
+        "title": "[Marketing Week] Bob Koigi: CMOs put brands before bots - https://marketingreport.one/",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVNzRFprb3FBZ05rd1NoZFEzTGlzQ0llWnJqLUJoeVpGb3VkVXo3MTRsU3h0aTkwam1MSmlpeEViVEVGXzNIWk5SWVNCYWdIbE5vQWF4eGt5eXQ3eU9YbFJ4UFlJQmdsWlFOT3oySzFpZ3VoYmI2Wi1XV3pSNERuNEl3eV9QX3pjTEZvRUFQSFJVU19LenZYQ3FESkVkUXYzRUFNOA?oc=5",
+        "source": "https://marketingreport.one/",
+        "published": "Fri, 27 Nov 2026 07:49:08 GMT",
+        "description": "[Marketing Week] Bob Koigi: CMOs put brands before bots&nbsp;&nbsp;https://marketingreport.one/"
       }
     ],
     "s3_ai": [
@@ -265,25 +407,18 @@
         "description": "AI 서비스 GPAI, eTL 접근 제한… 계정 연동 주의&nbsp;&nbsp;대학신문"
       },
       {
-        "title": "생성형 AI 자주 쓰는 대학생, 심층 학습경험 높아…KEDI, “대학, 능동적 활용 이끌어야” - 교수신문",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwNVNoSklvd0RWMkRZYXd5SWt5WG1iRnc2VFZWcVFpVEVNV3VtNEZrdDZHZ3haVWl5eVJRU3J3aW9Udmx3bTBYVDlBSWZDVUktZ2M4djVBUF9uSEFmMXlaZHYyNmp6SHM?oc=5",
-        "source": "교수신문",
-        "published": "Sat, 28 Nov 2026 04:26:42 GMT",
-        "description": "생성형 AI 자주 쓰는 대학생, 심층 학습경험 높아…KEDI, “대학, 능동적 활용 이끌어야”&nbsp;&nbsp;교수신문"
-      },
-      {
-        "title": "\"AI가 추천한 제품 샀어요\"…생성형 AI 이용자 절반이 구매 경험 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03QWpZc0hEWFB2QWRxWVo5WW1IeGFqaEoyTHBJMGlzNGJUbmp2dU51SnAxNTdrY0E1LU12eEIwOHpYUHYwSVQzbHFRZGVZS0tNVlZGZ2hYRU4yd0F5U3ZEWGZvOTNNSzDSAWxBVV95cUxQLVdfRWFuYXAwX19VNEpSbE9RM3FBMmVoUHMwbWVMb2xUVEJ3a3M1Z3dsdU9qcXI2RU5CVVFrdnh5LVNRY3AwV2l6bzRRcXhKeG12YWhHaGVBTW1GYVRFcDVQZ0g0RkhaMU1IX2s?oc=5",
-        "source": "머니투데이",
-        "published": "Sat, 28 Nov 2026 11:41:55 GMT",
-        "description": "\"AI가 추천한 제품 샀어요\"…생성형 AI 이용자 절반이 구매 경험 - 머니투데이&nbsp;&nbsp;머니투데이"
-      },
-      {
         "title": "앤트로픽 담은 ETF, 줄줄이 상장…LLM 기업 직접 투자 시대 열린다 - 더구루",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qSTFpdUFiM0hzN3VxaEdNdklGZUZVVmh1UUhSTXBxV1J1TTdlZUh2QXE1cUp6OWNGMHJuWXRiZ0xuMHg4SFI3QndOdWtFQ3hwcWJTUzdWZkVtdW1IV0E?oc=5",
         "source": "더구루",
         "published": "Sat, 28 Nov 2026 15:00:34 GMT",
         "description": "앤트로픽 담은 ETF, 줄줄이 상장…LLM 기업 직접 투자 시대 열린다&nbsp;&nbsp;더구루"
+      },
+      {
+        "title": "생성형 AI 자주 쓰는 대학생, 심층 학습경험 높아…KEDI, “대학, 능동적 활용 이끌어야” - 교수신문",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwNVNoSklvd0RWMkRZYXd5SWt5WG1iRnc2VFZWcVFpVEVNV3VtNEZrdDZHZ3haVWl5eVJRU3J3aW9Udmx3bTBYVDlBSWZDVUktZ2M4djVBUF9uSEFmMXlaZHYyNmp6SHM?oc=5",
+        "source": "교수신문",
+        "published": "Sat, 28 Nov 2026 04:26:42 GMT",
+        "description": "생성형 AI 자주 쓰는 대학생, 심층 학습경험 높아…KEDI, “대학, 능동적 활용 이끌어야”&nbsp;&nbsp;교수신문"
       },
       {
         "title": "네이버, 실시간 예약·데이터 기반 금융 확대…공공 AI 서비스 고도화 - 웹이코노미",
@@ -293,6 +428,20 @@
         "description": "네이버, 실시간 예약·데이터 기반 금융 확대…공공 AI 서비스 고도화&nbsp;&nbsp;웹이코노미"
       },
       {
+        "title": "[주목 e-AI] \"상호금융권 AX 선두주자\"…MG새마을금고…\"생성형 AI 내재화에 투자↑\" - 이코노미톡뉴스",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByRVU0QWdOSThLQThCRUhnZlU3ZjZNb29rUFRpYlNaZUQtcTlTZWlaOVJuMUtZMnBHWmlxSDZUTkNiRUgxWHYyMU80QnNVNE5nSTI3MkZ1aHBoaTNMUEg5bWpJZDJ4amVNYTJQWm5B?oc=5",
+        "source": "이코노미톡뉴스",
+        "published": "Fri, 27 Nov 2026 01:58:51 GMT",
+        "description": "[주목 e-AI] \"상호금융권 AX 선두주자\"…MG새마을금고…\"생성형 AI 내재화에 투자↑\"&nbsp;&nbsp;이코노미톡뉴스"
+      },
+      {
+        "title": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어 - GeekNews",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zQjJ1R0ZfUVc2Y1lmYVJMYmVxVHpJNDJoMDl6UFE2dk45V2RtN0ZuOEFJR3NEelg3QjFMQ28zRTJCbkZSMU1Sa3Bucw?oc=5",
+        "source": "GeekNews",
+        "published": "Sat, 28 Nov 2026 17:41:28 GMT",
+        "description": "Hugging Face의 악성코드 숨긴 GGUF LLM 모델, 다운로드 2,400건 넘어&nbsp;&nbsp;GeekNews"
+      },
+      {
         "title": "생성형 AI 위험 거버넌스에 '중국 방안' 나왔다 - www.cn-insight.kr",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wMlVtZ29VdG9SZXdBdTBtU0xwNDk2TVp1MkNvZktVWFNPczV3WXNGQV9uOHpDbV9xS2Z1RFFJZzM0ZklncnJiZFVwdTdaZlRpbWhhSjBZQ1lkVnE5V2I5dTdWcjVqOGlLb1E?oc=5",
         "source": "www.cn-insight.kr",
@@ -300,90 +449,41 @@
         "description": "생성형 AI 위험 거버넌스에 '중국 방안' 나왔다&nbsp;&nbsp;www.cn-insight.kr"
       },
       {
-        "title": "생성형 AI로 되살린 '사라지는 자연'… 디지털아트 특별전 - 디지털포용뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vd1BJM2s5VEw3R2E5Mk9oOUp2VEpJNWN1YXdQSjNaaUstbkRpcFBJY0tGakktY2RQUHpQVUYyVldTUldhdHdRbW1vWmZUQQ?oc=5",
-        "source": "디지털포용뉴스",
-        "published": "Fri, 27 Nov 2026 23:05:54 GMT",
-        "description": "생성형 AI로 되살린 '사라지는 자연'… 디지털아트 특별전&nbsp;&nbsp;디지털포용뉴스"
+        "title": "“생성형 AI 악용한 시험 부정행위 막는다”…기후부, 자체 대응책 마련 - 전기신문",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sSlFsRVVkLVlHdjdsY3d5QWZxWTBfeEpGYnNrNjI5aC12WGlmLWF3WDJrMmJ4UnF5OHZuQmNrSnVudy1yU0VjMzROOWoycDI0bGZFME1NX3BHNGVjTnFucUpmYWE5OHJTb1F3emZLckrSAXBBVV95cUxNbEpRbEVVZC1ZR3Y3bGN3eUFmcVkwX3hKRmJzazYyOWgtdlhpZi1hd1gyazJieFJxeTh2bkJja0p1bnctclNFYzM0TjlqMnAyNGxmRTBNTV9wRzRlY05xbnFKZmFhOThyU29Rd3pmS3JK?oc=5",
+        "source": "전기신문",
+        "published": "Fri, 27 Nov 2026 01:32:49 GMT",
+        "description": "“생성형 AI 악용한 시험 부정행위 막는다”…기후부, 자체 대응책 마련&nbsp;&nbsp;전기신문"
       },
       {
         "title": "논산시, 생성형 AI로 건축물 안전점검 행정 혁신…전국 우수기관 선정 - 중도일보",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZUnlTQVUxWnZ4QkxZV1ptUzZnMW5pcWlTUjFuYW1RSVBMOVVjekN4Wlk1YVlLTXJzdW0xNmpxRDA3WVVoNEwwRE9Lcm0wa3B6cFR3NHhCNHZCSHg2Y1c1eVdyWmNqM3NjUzF5bA?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndjZOSE9uRjhJSDd3aUhnSGRfRktXVnRoUW1icEpJdXBXQ0JsOG4zRXJaX2VLcUhpalU5TlNSdmFDSG5lb2tkMXdGRGh4Z0daSmJCM3JMMGZ4TXZITGhPekRROUc?oc=5",
         "source": "중도일보",
         "published": "Sat, 28 Nov 2026 11:52:48 GMT",
         "description": "논산시, 생성형 AI로 건축물 안전점검 행정 혁신…전국 우수기관 선정&nbsp;&nbsp;중도일보"
       },
       {
-        "title": "\"AI가 사라면 산다\"…생성형 AI 추천에 실제 지갑 연 소비자 무려 '절반' - 한경매거진",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTWRmV2x0OHE3LVVIQURxVXNrZ1ItY01KeG5LSmpPWE52NjFranhrTzg1RWVaNDN1czliT3hzSDcyanpGWGhPZGVjQVJuMTUxeklkblJDQXoyaTk2eXhTS0Z3ZWRrYWw1NFpUdQ?oc=5",
-        "source": "한경매거진",
-        "published": "Sat, 28 Nov 2026 01:00:00 GMT",
-        "description": "\"AI가 사라면 산다\"…생성형 AI 추천에 실제 지갑 연 소비자 무려 '절반'&nbsp;&nbsp;한경매거진"
-      },
-      {
-        "title": "[주목 e-AI] \"상호금융권 AX 선두주자\"…MG새마을금고…\"생성형 AI 내재화에 투자↑\" - 이코노미톡뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByRVU0QWdOSThLQThCRUhnZlU3ZjZNb29rUFRpYlNaZUQtcTlTZWlaOVJuMUtZMnBHWmlxSDZUTkNiRUgxWHYyMU80QnNVNE5nSTI3MkZ1aHBoaTNMUEg5bWpJZDJ4amVNYTJQWm5B?oc=5",
-        "source": "이코노미톡뉴스",
-        "published": "Fri, 27 Nov 2026 01:58:51 GMT",
-        "description": "[주목 e-AI] \"상호금융권 AX 선두주자\"…MG새마을금고…\"생성형 AI 내재화에 투자↑\"&nbsp;&nbsp;이코노미톡뉴스"
+        "title": "[기획: 북한도 생성형 AI 시대]② ‘지혜의 샘’ 진짜 자체 AI인가…관건은 모델보다 인프라 - 남북경협뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CYnhxWXBVdlI0NzN5NmdWM1plMklCOVNld3hNZ1ZWb29VeVdzcjB0N0IwcjFLa0ZfV3ZUS2RJQ3RkMnpMRmxVRnhiTDV5N1lRR3R2d2hEZGo2SkFjVVRSbmRMcDJmZnM?oc=5",
+        "source": "남북경협뉴스",
+        "published": "Fri, 27 Nov 2026 12:44:00 GMT",
+        "description": "[기획: 북한도 생성형 AI 시대]② ‘지혜의 샘’ 진짜 자체 AI인가…관건은 모델보다 인프라&nbsp;&nbsp;남북경협뉴스"
       }
     ],
     "s3_game": [
+      {
+        "title": "휴대용 울트라와이드 모니터 시장 2035년 전망: 하이브리드 근무와 모바일 게임 수요가 성장 견인 - IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbzJUenZDeDNzakFLLTlKT2RGbXBpdFpQNmN0SGFueGRxTjZBWXFlT2JtRHIwZ3BPaFVEcjZZdnY2NFA1bV9qa3UwbUExbHVGX0REVkduWHJLMm1kY2RCY1FPSXZieTZGd2JiX0NrdFplOHZBcGJnZmZZZEh6Wk82ekV0X1d0TXBMd0lPYllPNjgzaXRLNG1aLURNWWVNWUFILWxUdHVVVk4wUTdnTnpfZnJnUmZYckVTaW4zQmJidVllUkd3M0l1S2dUMHJlUQ?oc=5",
+        "source": "IndexBox",
+        "published": "Sat, 28 Nov 2026 20:06:04 GMT",
+        "description": "휴대용 울트라와이드 모니터 시장 2035년 전망: 하이브리드 근무와 모바일 게임 수요가 성장 견인&nbsp;&nbsp;IndexBox"
+      },
       {
         "title": "‘도깨비의세계’·‘제우스’ 잇단 흥행돌풍…“중견 게임 개발사·퍼블리셔 시너지 빛났다” - CEO스코어데일리",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVY0lUalFtYWdIempkQThkeHNxcWlJZmUzeEsyZWJlWmg3VlRQSW9uZVpJZjRSOWgyWnAwajBUTmRFV2hYM19JaGFWQzBZUXRTd1FNVTJLZVNEaWwybi0xcDR1MkY4NHVf?oc=5",
         "source": "CEO스코어데일리",
         "published": "Fri, 27 Nov 2026 22:00:00 GMT",
         "description": "‘도깨비의세계’·‘제우스’ 잇단 흥행돌풍…“중견 게임 개발사·퍼블리셔 시너지 빛났다”&nbsp;&nbsp;CEO스코어데일리"
-      },
-      {
-        "title": "[주간 게임 순위] '도깨비의세계' 1위 독주, 'FC 온라인' PC방 10% 2위 탈환 - 팝콘뉴스",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiNHhUMXE0S01VMThvMW5IMEVaNjg3QWVSeGFwOWRJb2xJYmg3NnpJRGRlYUtDd0RXdS13WXhOOUl6NEJSQUxMVEs3ZVB4c2E0ekNLaVFKVXB1QVZ5U1h0VlFkU2EyMUdqbjUyWHV30gFyQVVfeXFMUEF6WkY3dkNJcmJFdmRNMzF2eFpYRE1IeUxWMFhyYklYNVE3dFFHN1hvVWJSY2Vfc3BLeGZ1RFRnTUpPTFBTMXlSOXczVUxGSVlIeElvbW9QMkd2N2pqZnJ3WEJkbUNqOVg2VW9UUWdpcW1B?oc=5",
-        "source": "팝콘뉴스",
-        "published": "Thu, 26 Nov 2026 23:49:54 GMT",
-        "description": "[주간 게임 순위] '도깨비의세계' 1위 독주, 'FC 온라인' PC방 10% 2위 탈환&nbsp;&nbsp;팝콘뉴스"
-      },
-      {
-        "title": "데이터센터 타이쿤 - 게임메카",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GeXhnRDRDbEZVY1cxMV81c1N0UGRJZk9La1pKQVdURkVzV1c2aW9mb3lKT0k4eWNmaDRVYi1oVVY3TVdfb2xNSGZKN2tocTVJWGttaFA3SnpSc3pMcG04djlka0ZWTE1rWnc?oc=5",
-        "source": "게임메카",
-        "published": "Sat, 28 Nov 2026 02:48:56 GMT",
-        "description": "데이터센터 타이쿤&nbsp;&nbsp;게임메카"
-      },
-      {
-        "title": "AGF로 가는 페이트/그랜드 오더, 9년 된 모바일 게임이 별을 만나는 법 - ER 이코노믹리뷰",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Gdk9Zb2lOakExXzBuRVZzOFlCdEhFM0FPZFRSWHVVTG4zQkVoeUNxdk8yaTlRZGVCb0NJWmhWaHN4ZEh5RG1NN2Y4UW03bHhSRUJ6ZFNpSW9HWXA2Z0FwOWdKNDl0Nm5UdkN1Vg?oc=5",
-        "source": "ER 이코노믹리뷰",
-        "published": "Fri, 27 Nov 2026 02:01:36 GMT",
-        "description": "AGF로 가는 페이트/그랜드 오더, 9년 된 모바일 게임이 별을 만나는 법&nbsp;&nbsp;ER 이코노믹리뷰"
-      },
-      {
-        "title": "고블린 일렉트릭 - 게임메카",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Qbnk1YjJUSGhKMnN2WllKMXE4U2VTNEo0VFlPWmp2ZklMbDZMN0EyUVk1ZzBJTktUV2FzajRQTkwtbG9Jdm5xZ2JNUTl2dHVBU3RWVEVHQVAwcGNraVVwOUR5eUR3bnRMeXc?oc=5",
-        "source": "게임메카",
-        "published": "Sat, 28 Nov 2026 02:28:46 GMT",
-        "description": "고블린 일렉트릭&nbsp;&nbsp;게임메카"
-      },
-      {
-        "title": "Can★Do, 모바일 게임 '냥코대전쟁'의 초현실적이고 귀여운 문구류 출시 - www.haveagood-holiday.com",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVk82b1ZQamxqUDJsb2tFNXlybVBVdGhwME1lLXY5dHV2eXdIbExkUWVrcldMaTVnRXlSX0w2bkhCQlVUemlfYk5SX3ViR2tnRGhLblNDRzF3bWNuRUstSEJpSlhDWUJ3V3E0VHRMN3FseFcycHNlS3FlbWZJbzRBSmdzMDRDNmRvNkZQd0I2NA?oc=5",
-        "source": "www.haveagood-holiday.com",
-        "published": "Fri, 27 Nov 2026 02:51:06 GMT",
-        "description": "Can★Do, 모바일 게임 '냥코대전쟁'의 초현실적이고 귀여운 문구류 출시&nbsp;&nbsp;www.haveagood-holiday.com"
-      },
-      {
-        "title": "오리가먼트: 어 페이퍼 어드벤처 - 게임메카",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45azRwcHRKWjVKdGhxXzBvMmJyZnk2MDZUNV9IX1RqT1IzSHlKV2pQWnQwMklQOUpLUDRTbFdqQTdUOGd2RDU3Q0VTa2hyTU1rQzdNNHNldU1SYkxaSmc0U0N2YnFSSjVJekE?oc=5",
-        "source": "게임메카",
-        "published": "Fri, 27 Nov 2026 03:56:11 GMT",
-        "description": "오리가먼트: 어 페이퍼 어드벤처&nbsp;&nbsp;게임메카"
-      },
-      {
-        "title": "누군지 바로 알았다 - 게임메카",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DbTBlRjREU2E5MUN1STRtbVRabXJ4WmhuRy1QMVNBekZON01IRnhWc0xLRXk4T1BGbE5JTjJZNXA5Y0lQSW5LS1dEcEMyQzlJNHlBZFJoeHdTYTVlWGlkbjF3UWpyTGdkSXBGcU41LWtPalZtNVQ3RHdkbw?oc=5",
-        "source": "게임메카",
-        "published": "Fri, 27 Nov 2026 09:36:35 GMT",
-        "description": "누군지 바로 알았다&nbsp;&nbsp;게임메카"
       },
       {
         "title": "'제우스' 출시 100일 … 전투 무대가 많아졌다 - 더게임스",
@@ -393,27 +493,69 @@
         "description": "'제우스' 출시 100일 … 전투 무대가 많아졌다&nbsp;&nbsp;더게임스"
       },
       {
+        "title": "[멀티] 크라임라이트, 국내 정식 발매 - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGtCYnV4QVZHd1E3SENIZVptbU1rbEhVQks2OTY4VkZ2UW5wUm5WcTlobUkzYkR0UkxUV2hNekVCdElWeTRSX2ZZQjBCdE9fdkdPTTZ5b2NTMUZJZS1EbDd4RHdtRy15dEtDQkxmbWlBTWsxUUk2TmVTeDF4ZFFhSWVjS0RmTUxvSWc?oc=5",
+        "source": "게임메카",
+        "published": "Sat, 28 Nov 2026 09:15:48 GMT",
+        "description": "[멀티] 크라임라이트, 국내 정식 발매&nbsp;&nbsp;게임메카"
+      },
+      {
+        "title": "AGF로 가는 페이트/그랜드 오더, 9년 된 모바일 게임이 별을 만나는 법 - ER 이코노믹리뷰",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Gdk9Zb2lOakExXzBuRVZzOFlCdEhFM0FPZFRSWHVVTG4zQkVoeUNxdk8yaTlRZGVCb0NJWmhWaHN4ZEh5RG1NN2Y4UW03bHhSRUJ6ZFNpSW9HWXA2Z0FwOWdKNDl0Nm5UdkN1Vg?oc=5",
+        "source": "ER 이코노믹리뷰",
+        "published": "Fri, 27 Nov 2026 02:01:36 GMT",
+        "description": "AGF로 가는 페이트/그랜드 오더, 9년 된 모바일 게임이 별을 만나는 법&nbsp;&nbsp;ER 이코노믹리뷰"
+      },
+      {
         "title": "넥슨 신작 ‘템빨: 오버기어드’ 출시 기념 쌀먹 이벤트 - 게임와이",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SXzZpVDBOYlM2eHhPVjFHOVE2NjczZzd6bU1IdlhicmMtaTJuUnVGZkdBclRlZ0ktTE5oZGFGU3lqbW80bzlNX2NfTFI0Uk1rSHVwNFFvOEdiWkt2VkV5TlJEWVZld9IBakFVX3lxTE5OeEdaUWRWSVQ5UEtSWXhzd3MxZW4yb3M3TDFUQ1BObVowX19pbHczUlJydGtBYWdHUENDQmlEejRWcFpUNGh5WEIwTG5teGdqNE9jbmZnaEhvdXMzNGoyUDFVMDFwLU5zWVE?oc=5",
         "source": "게임와이",
         "published": "Fri, 27 Nov 2026 10:02:08 GMT",
         "description": "넥슨 신작 ‘템빨: 오버기어드’ 출시 기념 쌀먹 이벤트&nbsp;&nbsp;게임와이"
+      },
+      {
+        "title": "라오킹 한국 테마 서버 경쟁전 한다 합니다~ - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORVI2WF94V1lSeFFYTThRcWRQWjU5Q3lFVUcxcm42NEFYb3N3UkFBTDVDQnV5aE9LckpIcjA0SE40UnctVEZwbldWZlczYmR6aVNVMlFZdVhyVmgyX3FsYTV5WWRiYUFJX3dGcmZ4TVEtd3FqUU5kLVFuTFlqNmI0UWxGd24?oc=5",
+        "source": "게임메카",
+        "published": "Sat, 28 Nov 2026 10:32:04 GMT",
+        "description": "라오킹 한국 테마 서버 경쟁전 한다 합니다~&nbsp;&nbsp;게임메카"
+      },
+      {
+        "title": "게임업계, 블랙 프라이데이 특수 노린다 - 더게임스",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvOHZ5NWE1RWM4b3JGRnNlUzZfZXVBa2l6bVVubW9pS3hNRm5TLTZIS0VoMTh5Z1NsTnVCNHhMQmVxbHpHSEtzX3pRYUxqYXRQRGVyVVUxODdtVC05bF80UEtyTnVlT0hkcjBlUQ?oc=5",
+        "source": "더게임스",
+        "published": "Fri, 27 Nov 2026 01:40:00 GMT",
+        "description": "게임업계, 블랙 프라이데이 특수 노린다&nbsp;&nbsp;더게임스"
+      },
+      {
+        "title": "피크민 블룸 땅속 '비밀 동굴'이 열린다 - 게임와이",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OWGFJNU1wMkI4eFM0Q0hCRGRaZy1HOGxLWTk4bU9GVFZmbVJQUW5GdUFQaUt1bTUzTzcyVEpSY19FMG9FLUpOaHY0b1lVcDZtaEFnOThRcElxdUtHN0V5YWxuZmJTQdIBakFVX3lxTE1NZ3Z5alptOGJuX002cjA5TnJjQnFhTm5OcjVUcGdCeU9HR29UZ01GRTBuVWpfTkZ6UXdINm84MnplWjA1WlN1Nzg5U3RwN2YtSVQ2RkxNX2cyN0FsOFRQb3NLSS1JZXZGX2c?oc=5",
+        "source": "게임와이",
+        "published": "Fri, 27 Nov 2026 10:16:20 GMT",
+        "description": "피크민 블룸 땅속 '비밀 동굴'이 열린다&nbsp;&nbsp;게임와이"
+      },
+      {
+        "title": "거짓의 앨리스: 리톨드 테일 - 게임메카",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93OVk0WnFYN2RvRzBlMjV6b0tQal9YNjFyVjllOW5rYkk5V0UtaXpFQkNCMzExQlpNVkpuVWg5aU84Z3NrV1Q0eElja18zSmJRZV9EZXV0R2Fzd0RMNFZrbUdvOVU2VFZDVnc?oc=5",
+        "source": "게임메카",
+        "published": "Sat, 28 Nov 2026 04:57:14 GMT",
+        "description": "거짓의 앨리스: 리톨드 테일&nbsp;&nbsp;게임메카"
       }
     ],
     "s3_wemade": [
-      {
-        "title": "위메이드, 글로벌 최강 서버 결정전 ‘이미르컵 월드 챔피언십 시즌3’ 29일까지 진행 - 워크투데이",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNHA2OGR6OVlIRDZjcTFqYzR0OEsta2pVZXdaUFRPZVlHVHFtT1RqWTl0MVljeFhBb2FJVi1xcDIxdkE0VnJXNDlQZUZDRTUyT3hyd0dTeXlPeUhCbWQ1cVJCSkNDcGhBbmlVeQ?oc=5",
-        "source": "워크투데이",
-        "published": "Sat, 28 Nov 2026 10:04:04 GMT",
-        "description": "위메이드, 글로벌 최강 서버 결정전 ‘이미르컵 월드 챔피언십 시즌3’ 29일까지 진행&nbsp;&nbsp;워크투데이"
-      },
       {
         "title": "위메이드, '이미르컵 월드 챔피언십 시즌3' 28일 개막 - 지디넷코리아",
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFVFltV0ZIX3dST1ctc0RLd1Y1ZDF6alJheWNlVzMxTzN1bV9heGZCcmI2OUhVb18zeE0xREV2R0plWHJMWURIUzVBNnNXbzQ2VmZWZEhB?oc=5",
         "source": "지디넷코리아",
         "published": "Fri, 27 Nov 2026 07:26:02 GMT",
         "description": "위메이드, '이미르컵 월드 챔피언십 시즌3' 28일 개막&nbsp;&nbsp;지디넷코리아"
+      },
+      {
+        "title": "위메이드, 글로벌 최강 서버 결정전 ‘이미르컵 월드 챔피언십 시즌3’ 29일까지 진행 - 워크투데이",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNHA2OGR6OVlIRDZjcTFqYzR0OEsta2pVZXdaUFRPZVlHVHFtT1RqWTl0MVljeFhBb2FJVi1xcDIxdkE0VnJXNDlQZUZDRTUyT3hyd0dTeXlPeUhCbWQ1cVJCSkNDcGhBbmlVeQ?oc=5",
+        "source": "워크투데이",
+        "published": "Sat, 28 Nov 2026 10:04:04 GMT",
+        "description": "위메이드, 글로벌 최강 서버 결정전 ‘이미르컵 월드 챔피언십 시즌3’ 29일까지 진행&nbsp;&nbsp;워크투데이"
       },
       {
         "title": "위메이드, 이미르컵 월드 챔피언십 시즌3 개막 - 베타뉴스",
@@ -474,6 +616,13 @@
     ],
     "s3_blockchain": [
       {
+        "title": "볼트레이 게임즈 ‘소드 x 스태프’, 인기 애니 ‘전생슬’ 컬래버 전개 - 데일리포스트",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gb2paTzlQUGRfYnpmcDZvd0c5bld5dHdfcHZHdDU1eXpNMGdPNW5udW5XT3JQSzdQOFB6VmhsNFRCczB2Vlc0RVdoUGlLNGNVVk4zT08wOXB1NnFKWmdodUJ6RmZkMU54cHJSRi1ZY9IBc0FVX3lxTFBldXEyMlBrY1hqbjlCam9CbVNKYVZMQ25vejZOQ3dwY2x3MjhQNHJWcERkNlpObEVsTFdtTzRVYk15YVVITUZ6cGZhbHRqM3dLdW5NM3pQNHNQTU1NSnRUWkliLWxNN0VvOXZLTFBxdVR4dEk?oc=5",
+        "source": "데일리포스트",
+        "published": "Fri, 27 Nov 2026 03:30:31 GMT",
+        "description": "볼트레이 게임즈 ‘소드 x 스태프’, 인기 애니 ‘전생슬’ 컬래버 전개&nbsp;&nbsp;데일리포스트"
+      },
+      {
         "title": "최고가 대비 99.9% 폭락한 넷마블 코인... 바이비트 상장폐지 - 게임와이",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52OXIzczhUUnlpdWp1LU5SWFBLd3dOTy1CNEJRbW9sRmxNZlExYVlkYV95QkFTc1QzNG85aHBXX3Nsb0JXaDMtM3VxMUJQX1lVeUVra2taTUo1QTlPbDFSWlE1TGxWU03SAWpBVV95cUxOQVozOC1TUVg5WmdNRkhINTdwcmdDOHpRNkFLcEZIalMwaVZXV0ZTY1NyZURUZ2l3WFJ2X3dhWEhDRGpPcE1SRjU4TDU4aHBLLTFCemcxdlNzUlg3VHFGVHppMlU3eFNoVmJ3?oc=5",
         "source": "게임와이",
@@ -488,11 +637,11 @@
         "description": "샌딥 네일월, Bennu가 Web3 정신을 바탕으로 규제 준수형 기업 결제 서비스를 구축하고 있다고 밝혀&nbsp;&nbsp;Traders Union"
       },
       {
-        "title": "볼트레이 게임즈 ‘소드 x 스태프’, 인기 애니 ‘전생슬’ 컬래버 전개 - 데일리포스트",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Gb2paTzlQUGRfYnpmcDZvd0c5bld5dHdfcHZHdDU1eXpNMGdPNW5udW5XT3JQSzdQOFB6VmhsNFRCczB2Vlc0RVdoUGlLNGNVVk4zT08wOXB1NnFKWmdodUJ6RmZkMU54cHJSRi1ZY9IBc0FVX3lxTFBldXEyMlBrY1hqbjlCam9CbVNKYVZMQ25vejZOQ3dwY2x3MjhQNHJWcERkNlpObEVsTFdtTzRVYk15YVVITUZ6cGZhbHRqM3dLdW5NM3pQNHNQTU1NSnRUWkliLWxNN0VvOXZLTFBxdVR4dEk?oc=5",
-        "source": "데일리포스트",
-        "published": "Fri, 27 Nov 2026 03:30:31 GMT",
-        "description": "볼트레이 게임즈 ‘소드 x 스태프’, 인기 애니 ‘전생슬’ 컬래버 전개&nbsp;&nbsp;데일리포스트"
+        "title": "암호기술 스타트업 월넛, '혁신성장유형 벤처기업' 확인 획득 - 머니투데이 - 머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuS1dFWklCLV9pVVhObmVRVUJtWUIxMGlEZUtubENBSUM2RzJOR1hkTU16Z0RheXRwVlJsdnBVRXNPRzdVT3ZRcnFyVTIzaHBuT3k3NWR6dFhWel9iODBuMkctN3kzUHZhQUVaVFhIVGl6QdIBckFVX3lxTFBuS1dFWklCLV9pVVhObmVRVUJtWUIxMGlEZUtubENBSUM2RzJOR1hkTU16Z0RheXRwVlJsdnBVRXNPRzdVT3ZRcnFyVTIzaHBuT3k3NWR6dFhWel9iODBuMkctN3kzUHZhQUVaVFhIVGl6QQ?oc=5",
+        "source": "머니투데이",
+        "published": "Fri, 27 Nov 2026 07:43:32 GMT",
+        "description": "암호기술 스타트업 월넛, '혁신성장유형 벤처기업' 확인 획득 - 머니투데이&nbsp;&nbsp;머니투데이"
       },
       {
         "title": "넥슨 ‘서든어택’, 태디의 개선 패치 7탄 적용…최대 QHD 해상도 지원 - 데일리포스트",
@@ -500,13 +649,6 @@
         "source": "데일리포스트",
         "published": "Fri, 27 Nov 2026 03:54:54 GMT",
         "description": "넥슨 ‘서든어택’, 태디의 개선 패치 7탄 적용…최대 QHD 해상도 지원&nbsp;&nbsp;데일리포스트"
-      },
-      {
-        "title": "암호기술 스타트업 월넛, '혁신성장유형 벤처기업' 확인 획득 - 머니투데이 - 머니투데이",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuS1dFWklCLV9pVVhObmVRVUJtWUIxMGlEZUtubENBSUM2RzJOR1hkTU16Z0RheXRwVlJsdnBVRXNPRzdVT3ZRcnFyVTIzaHBuT3k3NWR6dFhWel9iODBuMkctN3kzUHZhQUVaVFhIVGl6QdIBckFVX3lxTFBuS1dFWklCLV9pVVhObmVRVUJtWUIxMGlEZUtubENBSUM2RzJOR1hkTU16Z0RheXRwVlJsdnBVRXNPRzdVT3ZRcnFyVTIzaHBuT3k3NWR6dFhWel9iODBuMkctN3kzUHZhQUVaVFhIVGl6QQ?oc=5",
-        "source": "머니투데이",
-        "published": "Fri, 27 Nov 2026 07:43:32 GMT",
-        "description": "암호기술 스타트업 월넛, '혁신성장유형 벤처기업' 확인 획득 - 머니투데이&nbsp;&nbsp;머니투데이"
       },
       {
         "title": "넷마블 가상자산의 추락...99.9% 폭락한 MBX 오늘 상장폐지 - 디지털애셋",
@@ -528,13 +670,6 @@
         "source": "FinanceFeeds",
         "published": "Fri, 27 Nov 2026 16:08:46 GMT",
         "description": "OIO 그룹과 W 그룹, 럭셔리 자동차와 Web3 금융 결합하는 1억 5천만 달러 규모 지분 파트너십 개요&nbsp;&nbsp;FinanceFeeds"
-      },
-      {
-        "title": "게임파이 투자 시 피해야 할 5가지 흔한 실수 - FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43SHI1ZFhpU3VXN19vNEtEQkptQ2tWZVZvaGZjbjlJQm1HYTA3VzgyNHBJblVuVkIxQklFbWZ5VVpnSGpTUDBxdFp0azdFM25jMm5jbmhCWlp1MWl4eTY5LXhjb0g3ck5lN2ZR?oc=5",
-        "source": "FinanceFeeds",
-        "published": "Thu, 26 Nov 2026 21:45:13 GMT",
-        "description": "게임파이 투자 시 피해야 할 5가지 흔한 실수&nbsp;&nbsp;FinanceFeeds"
       }
     ]
   },
@@ -548,8 +683,8 @@
       },
       {
         "rank": 2,
-        "name": "배틀그라운드",
-        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%b0%b0%ed%8b%80%ea%b7%b8%eb%9d%bc%ec%9a%b4%eb%93%9c",
+        "name": "발로란트",
+        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%b0%9c%eb%a1%9c%eb%9e%80%ed%8a%b8",
         "pct": ""
       },
       {
@@ -560,8 +695,8 @@
       },
       {
         "rank": 4,
-        "name": "발로란트",
-        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%b0%9c%eb%a1%9c%eb%9e%80%ed%8a%b8",
+        "name": "배틀그라운드",
+        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%b0%b0%ed%8b%80%ea%b7%b8%eb%9d%bc%ec%9a%b4%eb%93%9c",
         "pct": ""
       },
       {
@@ -578,20 +713,20 @@
       },
       {
         "rank": 7,
+        "name": "Roblox",
+        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=Roblox",
+        "pct": ""
+      },
+      {
+        "rank": 8,
         "name": "리니지 클래식",
         "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%a6%ac%eb%8b%88%ec%a7%80+%ed%81%b4%eb%9e%98%ec%8b%9d",
         "pct": ""
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "메이플 스토리",
         "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=%eb%a9%94%ec%9d%b4%ed%94%8c+%ec%8a%a4%ed%86%a0%eb%a6%ac",
-        "pct": ""
-      },
-      {
-        "rank": 9,
-        "name": "Roblox",
-        "link": "https://www.gametrics.com/gameinfo/gameinfo01.aspx?gamename=Roblox",
         "pct": ""
       },
       {
@@ -604,15 +739,15 @@
     "gplay_kr": [
       {
         "rank": 1,
-        "name": "도깨비의세계",
-        "developer": "Kakao Games Corp.",
-        "link": "https://play.google.com/store/apps/details?id=com.kakaogames.dokkaebi"
-      },
-      {
-        "rank": 2,
         "name": "템빨: 오버기어드",
         "developer": "NEXON Company",
         "link": "https://play.google.com/store/apps/details?id=com.nexon.overgeared"
+      },
+      {
+        "rank": 2,
+        "name": "도깨비의세계",
+        "developer": "Kakao Games Corp.",
+        "link": "https://play.google.com/store/apps/details?id=com.kakaogames.dokkaebi"
       },
       {
         "rank": 3,
@@ -658,9 +793,9 @@
       },
       {
         "rank": 10,
-        "name": "로얄 매치 Royal Match",
-        "developer": "Dream Games, Ltd.",
-        "link": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch"
+        "name": "로블록스 (Roblox)",
+        "developer": "Roblox Corporation",
+        "link": "https://play.google.com/store/apps/details?id=com.roblox.client"
       }
     ],
     "appstore_kr": []
@@ -683,8 +818,8 @@
       "sign": "+"
     },
     "wemix": {
-      "krw": 145.91,
-      "chg24h": -0.2896541738922827,
+      "krw": 145.58,
+      "chg24h": -1.0564205386365226,
       "dir": "FALLING",
       "sign": "-"
     }
@@ -692,76 +827,76 @@
   "sections": {
     "s1": [
       {
-        "title": "PAX Unplugged 2026: This year’s best talks, panels and networking events for board game industry professionals - BoardGameWire",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLWlxV0pMTHQxZE1PWGYxeEJvLVduckhPRzNJZXU3N09DazBZNFpJcDljclNoTEJnVnVGc0o5M2VMVTUtS3R3T18xNmJOSGU1ZHBjX1dQLW8wVjJBVExDLWtqMERGSGJBaUVXUnVkaHl0ZW9FdlQ4dVZKN3FyZ1VxU1pTLXVwLUZhWmZSdnZrYnZLZ1J1T05pZkFQUmtUd2hJM2hudUloeXJwUktBdVNvbVpUM1BDc3hyTFB2Nk9QQkF6ckk1a2JETmhYOUdDdTlfVS1iUFdCQzFmMWtyQ0FnazA5dmpQVkhrMm9v?oc=5",
-        "source": "BoardGameWire",
-        "published": "Tue, 24 Nov 2026 15:16:58 GMT",
-        "description": "PAX Unplugged 2026: This year’s best talks, panels and networking events for board game industry professionals&nbsp;&nbsp;BoardGameWire"
+        "title": "AB180, 지스타서 게임사 글로벌 성장 전략 공유…출시 전 매출 예측 제안 - 지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VSE5Gd1Mwd3V3eTNaM2ljY2R1LXRmUXYxQlNtLWJqbUhZZlNvZi11ZEZDdEpjRlYtWEcwMUdWTkNOODlodEI0UERtb3lTRjZwWmJCX093?oc=5",
+        "source": "지디넷코리아",
+        "published": "Tue, 24 Nov 2026 06:42:48 GMT",
+        "description": "AB180, 지스타서 게임사 글로벌 성장 전략 공유…출시 전 매출 예측 제안&nbsp;&nbsp;지디넷코리아"
       },
       {
-        "title": "Tencent Joins International Game Industry Cooperation Discussions with Six Nations - Inven Global",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONHdaN0Y4RWVQNU5QTmdTaWRBbVBTSDNKTDl1TkZuaUh5V0dSWTVsdGdCdTIxRjZ3M2V3Ymx2WFpseTU1dmhQZVJnYkJJcVQ3ZXZYRm5RamRHeGVfdlBWcnRPLXhISGptdHVaeGk5TTU2WWlxeGpDZ3k1X0hSM0p6UXd4R0ZKajE0RjhCX3FpNzFlUF9GWkY2TXpYUGkxZE1HeTZyUEppT185eGt0dG85d0U4OVo1dkZveHZQazdOV1MzQkk?oc=5",
-        "source": "Inven Global",
-        "published": "Wed, 25 Nov 2026 02:05:49 GMT",
-        "description": "Tencent Joins International Game Industry Cooperation Discussions with Six Nations&nbsp;&nbsp;Inven Global"
+        "title": "6개국 게임산업 관계자 부산에 모였다... IP·인재 육성 국제협력 논의 - 전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ybU40TG14aEtLRzBYeDBRNU9Ud25ZYzdFcVBVOWpFR19nVXZNSV9TOVAtQTlqekZOc3E5YktGNFFLZGlvR0VsRWhKOTNCUQ?oc=5",
+        "source": "전자신문",
+        "published": "Wed, 25 Nov 2026 02:45:40 GMT",
+        "description": "6개국 게임산업 관계자 부산에 모였다... IP·인재 육성 국제협력 논의&nbsp;&nbsp;전자신문"
       },
       {
-        "title": "GTA 6 After Launch: How Rockstar Keeps the Hype - shattered.io",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWNUaFJFSFZlNG82VnM1cHpvM2hDSkVlRU5XaXRyM2tKWElCM3hzbjVod2RBSnNDdDJHNUI4TE1WTXN5N0lEakpQaG44LTlxaDViOEd0X2xjbXFLMlZjTFpHNlVxdFY1RHF0M1pTTWRzLUgzemJZYXVGZVpRYWFTcGl0S3dwa0VzdW4wazI5a2Y?oc=5",
-        "source": "shattered.io",
-        "published": "Thu, 26 Nov 2026 01:39:57 GMT",
-        "description": "GTA 6 After Launch: How Rockstar Keeps the Hype&nbsp;&nbsp;shattered.io"
+        "title": "“신규 유저 확보만으론 부족하다” 애피어, 에이전틱 AI로 게임 마케팅 혁신 - 뉴스탭",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjRmJ1TU81U2ctektHNzh6WWM0a3R1UjFwU3pDWkRmeFBRNFFXSXB3NVdPblpPazVXdFdMcGJ6Y2tzU2dqVm5QVzBPQkYwTTVFWHQ0NHBFWW16d3hBc21QWnY4VzljVmhIUmNCQQ?oc=5",
+        "source": "뉴스탭",
+        "published": "Wed, 25 Nov 2026 01:40:27 GMT",
+        "description": "“신규 유저 확보만으론 부족하다” 애피어, 에이전틱 AI로 게임 마케팅 혁신&nbsp;&nbsp;뉴스탭"
       },
       {
-        "title": "How extensive is the geography of Steam developers: where were the highest-grossing and most popular games of 2026 made - WN Hub",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwQjhVVmJzQkhUR0E1MzlKb3NLYm5LZnFPZ28xbWpQR3RWbkZpTzZ2SXAxa1FNQ29qYlo5RllDdTF2NXQyWWN5dm9DNUg2a0RYZk52UHBOM2VPQWZuV3BQMkRjcDg?oc=5",
-        "source": "WN Hub",
-        "published": "Thu, 26 Nov 2026 13:32:31 GMT",
-        "description": "How extensive is the geography of Steam developers: where were the highest-grossing and most popular games of 2026 made&nbsp;&nbsp;WN Hub"
+        "title": "대구글로벌게임센터, ‘지스타 2026’서 지역 게임기업 해외 진출 지원 - 매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kQkxsc293dERFMVBpRGhpaXFHNUg5WUtURlVnR19BTWJmYndyQTdmQl80Zkdqa3pPWXZnVE41QTY1b1lSS2c3YkNDb0NUQzRLTS1nS3N6RFAzajdsUktJa1QwYzY?oc=5",
+        "source": "매일일보",
+        "published": "Thu, 26 Nov 2026 07:36:59 GMT",
+        "description": "대구글로벌게임센터, ‘지스타 2026’서 지역 게임기업 해외 진출 지원&nbsp;&nbsp;매일일보"
       },
       {
-        "title": "One week on, here's the impact GTA 6's launch had on the industry so far - GamesIndustry.biz",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZHRSc1l6c0d4Z2t4S3lKbUtzSDZod08wOG95Z1RjNmdPRDNMejBmdU40a0ItLWpZa3JsRzRfYjVqckRDRmhkQUdzeU00NHNQOUo5YVRlX3FaMlpzMm5COWg1UEpBOVlvaEk5NkNQTXpFek40cFJZc2RjRFpfRUNfc3dnTHl3SEI0X01WT3YyVzgzMGlmdjZBbmJDZy1tYmty?oc=5",
-        "source": "GamesIndustry.biz",
-        "published": "Fri, 27 Nov 2026 16:38:10 GMT",
-        "description": "One week on, here's the impact GTA 6's launch had on the industry so far&nbsp;&nbsp;GamesIndustry.biz"
+        "title": "신규 유저 이어 ‘장기 가치’까지...애피어, 지스타서 게임 AI 광고 전략 제시 - 매일경제",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0eGt6bDhFLWVFRF9GQ25ER2w5TVE3aUVRUEF4VFFHWmNlRm9CekotSG9jZEt3ZUw0TldqMXhTR3lXYTB3UGFHZmFZUndmZw?oc=5",
+        "source": "매일경제",
+        "published": "Tue, 24 Nov 2026 07:37:49 GMT",
+        "description": "신규 유저 이어 ‘장기 가치’까지...애피어, 지스타서 게임 AI 광고 전략 제시&nbsp;&nbsp;매일경제"
       }
     ],
     "s2": [
       {
-        "title": "How Brands Are Using In-Person Communities to Reach Consumers - U.S. Chamber of Commerce",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQmJrWWlWNTg2VUwyZWJRcldxU1Z1cExsd0lLNVhRSTFMVWFrc3dabnJnb0tfSWwtMkRiby10YVhfT2xJM1gxS3U4aUVKMDItb3RzeVl3eURWSUFOcV9OeEVva3N6WG5pWFVtWDBScUFIV3RtQXJWa0Foc0VNMHBkRUNJTUxyWHdNNU9rajVUdUkyeFlwX200Yg?oc=5",
-        "source": "U.S. Chamber of Commerce",
-        "published": "Mon, 23 Nov 2026 16:07:04 GMT",
-        "description": "How Brands Are Using In-Person Communities to Reach Consumers&nbsp;&nbsp;U.S. Chamber of Commerce"
+        "title": "유행 끝난 줄 알았는데…1억대 돌파한 '추억의 게임기' [트렌드+] - 한국경제",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tNDVWRFhvZU1jSHNfMjBOSGMtTGtVN1d5QWtaSnlWTmJYMlVEQXBEc210Sk45b0VFOUZyZldVdmtQdGdDOVZuMTQzaVNWTHlxemtaOGNtN2xlZw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 23 Nov 2026 06:32:53 GMT",
+        "description": "유행 끝난 줄 알았는데…1억대 돌파한 '추억의 게임기' [트렌드+]&nbsp;&nbsp;한국경제"
       },
       {
-        "title": "Inside Black Friday 2026 - License Global",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRm1oT1RtNFlEbnRQZmF0SWFUQWFKU2pLR1BHeEswWW1wd2dHZHJVRXc0MWRuVHpWRi16TWdVVnEzQUZ5LTRiUV9XWVpYRWM0c3lqWTd0YU5JenlzWnJwekljS1RJRk5JSVFfVkxuVnJUZzBrVS0tS0VHOWNxQU1SNFE4ZGNTTVQ4d292VXJWMU1TY0VVN05ROEVOcVZOR2tSUVQ2ZWF2TU9HVlQtSDQ5Y1NDVHZHYnRaS194Sg?oc=5",
-        "source": "License Global",
-        "published": "Wed, 25 Nov 2026 21:32:35 GMT",
-        "description": "Inside Black Friday 2026&nbsp;&nbsp;License Global"
+        "title": "유통家 ‘대세’로 떠오른 ‘이종 협업’···식품·패션업계 손잡고 MZ세대 ’정조준‘ - 투데이코리아",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vc1gwMWg4Y2tnMGFzWGRiclNhVERiSWpYc3hfQ3VTdzZLckNjMk9xRkhKVXNWYXREbVhWeURoakRpNzlGNldmT2E2UGpXcFA0VVBPMFN6TDBpV1Fua09FMlZ1OGxnTEQtNGJNSkFxQmk?oc=5",
+        "source": "투데이코리아",
+        "published": "Fri, 27 Nov 2026 10:00:00 GMT",
+        "description": "유통家 ‘대세’로 떠오른 ‘이종 협업’···식품·패션업계 손잡고 MZ세대 ’정조준‘&nbsp;&nbsp;투데이코리아"
       },
       {
-        "title": "K-Pop Stars, Art and Unexpected Collabs: Inside the 2026 Watch Innovation Playbook - Vogue",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3V1dlBQLWYxQXNZSFBYSWwtUzNSd2lPQmE4SWpQQXZfV1lqeW50TXZKdlFhM2F2NjVmSDlvRGJvclI4djU0ZDQzME5uQWVxTTZob2tGSnU5LUNhdlRSdEwtOWZGVXJFdXcxb05DTmVYYk01c2VXVjlPOW9hTG8xeDQtQ0E3QjhTZ0N1YjUxeGZsSkV0eDF4ei1rQmU5b1FGRTY5eFI2MEhpenZjZXVn?oc=5",
-        "source": "Vogue",
-        "published": "Wed, 25 Nov 2026 05:30:00 GMT",
-        "description": "K-Pop Stars, Art and Unexpected Collabs: Inside the 2026 Watch Innovation Playbook&nbsp;&nbsp;Vogue"
+        "title": "90년대 핫템 ‘다마고치’가 아직도…누적판매 1억 대 넘어 - 국제신문",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcW5vSFkycEtmQmdLMnVDM1hTY3pDamJEeVcxa2NHamJrbDg0VUt1TkpxeUFhTXpya1k2cjlJWU5nRXRjQ3FBTXBoLUJhcWZEdzVHTGRaMkJSaHFfck5EZGRvelZ4Yy0xVWVvRURtMkdUdVJ2NlVpYWhNOElfb0RQVlY3cF94WXBXdS1xYkZn?oc=5",
+        "source": "국제신문",
+        "published": "Mon, 23 Nov 2026 06:40:00 GMT",
+        "description": "90년대 핫템 ‘다마고치’가 아직도…누적판매 1억 대 넘어&nbsp;&nbsp;국제신문"
       },
       {
-        "title": "Singles’ Day 2026: VICs, Gen Z drive China online luxury - Jing Daily",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMmlMN3lhZ2ptVzFMY0ZEdmpmeWg3S1Z1cTEzZmVjUThqYmp5b3JhX1RmVVdIMGU4RGlNTkwxSG9GRVVhb2hDczBUQVN0QW9MQUJ1ODVaQl84bjdITHY1NzkwdHRvV0dWTVgyd2lrNEcwMWQ4WFk0STN2RUt1Ujl3UEl3Wm8tV2lE?oc=5",
-        "source": "Jing Daily",
-        "published": "Mon, 23 Nov 2026 12:20:24 GMT",
-        "description": "Singles’ Day 2026: VICs, Gen Z drive China online luxury&nbsp;&nbsp;Jing Daily"
+        "title": "'늙크크' 전유물이라고?…누적판매 1억대 다마고치는 진화 중 - 연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zRnBESlVPYXV0UnowTUlqMHlrX29WYkhhVExMTGpfMGlod01XZnltUV9xczVDbTFJb3lKYjBkb1JyRVhOZ2VlMHFfQllPWjEzSTNFdTN4RnRkY0XSAWBBVV95cUxPS0Z5N3kwRzluVUFBRDF4bXN1N1RWdFlDSi1ZU3NQV0lDMVVmb29leFpFckVGaEI1blVQU2t3djJNQTJ4T2dUdEVVMUpGTnpQdFZackk1Z3hhNjdYR2t1bEo?oc=5",
+        "source": "연합뉴스",
+        "published": "Mon, 23 Nov 2026 06:26:33 GMT",
+        "description": "'늙크크' 전유물이라고?…누적판매 1억대 다마고치는 진화 중&nbsp;&nbsp;연합뉴스"
       },
       {
-        "title": "How K-Beauty Is Expanding Across the GCC Through Retail Partnerships and Consumer Demand - BeautyMatter",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aMzdVUXhPNjVxVzVoektkUHIyTzllb00yNjFBZksxdWlKaWNHTGNfYU02d0dIb3loSnJ5VWpTczd4S0R3bmNRTlpUZjVCN0tTS2d3d1d3U1hMUkdaNTc1VG9BUlNUaGpVRU85UjdXQnNvYXNRTTVF?oc=5",
-        "source": "BeautyMatter",
-        "published": "Tue, 24 Nov 2026 19:12:52 GMT",
-        "description": "How K-Beauty Is Expanding Across the GCC Through Retail Partnerships and Consumer Demand&nbsp;&nbsp;BeautyMatter"
+        "title": "[맛있는 크리스마스 上] 일상에서 만나는 '특별한 케이크'...연말 설렘 미리 즐긴다 - 반론보도닷컴",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GTk1jd2ZnajdoUEsxeUV4Nk0zSGRWeW5ycXBhbEl4Qm5jVzBGR2dRTE5TVTR2dnZJMWZqN2djQzkwTExOaXJPa2s3MU9ZZFdpWnlRU3JxUVBaRjV1aXJlZUh4VVFXUFJfVTROX2dLQUbSAXBBVV95cUxNRk5NY3dmZ2o3aFBLMXlFeDZNM0hkVnlucnFwYWxJeEJuY1cwRkdnUUxOU1U0dnZ2STFmajdnY0M5MExMTmlyT2trNzFPWWRXaVp5UVNycVFQWkY1dWlyZWVIeFVRV1BSX1U0Tl9nS0FG?oc=5",
+        "source": "반론보도닷컴",
+        "published": "Fri, 27 Nov 2026 06:45:47 GMT",
+        "description": "[맛있는 크리스마스 上] 일상에서 만나는 '특별한 케이크'...연말 설렘 미리 즐긴다&nbsp;&nbsp;반론보도닷컴"
       }
     ],
     "s3": [
@@ -807,7 +942,7 @@
           "title": "[오늘의 게임·IT 소식] 5민랩, 신작 ‘세계허구관리연맹: WPCA’ 첫 CAT 참가자 모집 外 : 네이버 블로그 - Naver Blog",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVB1bWQ2dzZ0QzZVX1hCN2g3RHJZdEkxbVJYYjJFWW03czlnOHNZVWNzaXRRV2UwTFNNNUVveHIyNGk2S3lUMlU5NDJXY2xvN0wwRnptMEhRcXk4SUFLdFdiT3lhbV9INWo3eExPUVQwcGdnQWR3azhDejFDR2ZDZmJsSmV3R3NCcFU3TmF4RQ?oc=5",
           "source": "Naver Blog",
-          "published": "Sat, 28 Nov 2026 14:09:57 GMT",
+          "published": "Sat, 28 Nov 2026 14:13:57 GMT",
           "description": "[오늘의 게임·IT 소식] 5민랩, 신작 ‘세계허구관리연맹: WPCA’ 첫 CAT 참가자 모집 外 : 네이버 블로그&nbsp;&nbsp;Naver Blog"
         },
         {
@@ -825,18 +960,18 @@
           "description": "Loopify’s X thread covers five years of Treeverse development ahead of its official launch&nbsp;&nbsp;eGamers.io"
         },
         {
-          "title": "Social casino games: The 5 titles our team is backing this weekend - OregonLive.com",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOXlWcVU3MkJQZnJvYXkxV3JYNEpjc04xX29hYy1VemI5VGVmTDhXQThVTEVuZ184RTdncUQ2R0JmZFlHSEF3TGhxR1kybG5uVS1ZUTdQd3dXUUJlQWhra3lGMlkzQ0M1WDY4c0hzN2J2cTN2TkxMUERUUGp5Wmw0b2FhQzhpalBtRnRodExVc0JZT0F4XzFobW4yaVV3ZDlHb1loV3hDZXA1UjVCQ2JOaXZ5TTM3cG9D?oc=5",
-          "source": "OregonLive.com",
-          "published": "Sat, 21 Nov 2026 16:46:00 GMT",
-          "description": "Social casino games: The 5 titles our team is backing this weekend&nbsp;&nbsp;OregonLive.com"
-        },
-        {
           "title": "Wemade hosts 'YMIR Cup' Season 3, 250 South Korean representatives set to sortie - 게임메카",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4N2F5V0RvajhOTGdYYnlxVDFTcUlRVWhjdXFEUFMxZWxLSUM4cU1kaThaQXFvb1htamc0ZU5QWktCc25faVpGd2IxTjhmY056RjYyenBCbjJmX2h5?oc=5",
           "source": "게임메카",
           "published": "Fri, 27 Nov 2026 09:38:52 GMT",
           "description": "Wemade hosts 'YMIR Cup' Season 3, 250 South Korean representatives set to sortie&nbsp;&nbsp;게임메카"
+        },
+        {
+          "title": "Yield Fields opens First Harvest on 28th November with a $500,000 Farmers Co-op - eGamers.io",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSkpFd2hFTDFJRUlSYU4yU2hyWWtRZ2xKMkZHWV9GdWdRYmNJRzlUMEo0YVE5aHRsbEFwV0ZEQWVmYlFxODlfNFhwajdQd2pxeHhRR0NVNk1hZzd0NmRyMzhPWWtKVUhqRWhVRk1CWDhZV0lnYlM0LUVremppTXRSa1lkQ2s1clZPblozM2l5MUN6VnNrY0Y4V05PRkdQdw?oc=5",
+          "source": "eGamers.io",
+          "published": "Fri, 27 Nov 2026 17:45:48 GMT",
+          "description": "Yield Fields opens First Harvest on 28th November with a $500,000 Farmers Co-op&nbsp;&nbsp;eGamers.io"
         }
       ],
       "wemade": [
@@ -895,7 +1030,7 @@
           "title": "Crows 2026 Draft wrap night two: Defensive duo destined for Thebarton - afc.com.au",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVFKZHoyX3AxNTNCYUd2RzFVT2dzbGNHcTJ2QkhpZ0kzN3JNRUZiUUxnZk1oTFE5RzE3eUFQSWhZbFQyc2ozdklfVEFXNnVlTFpFQ1VOV01PRzJ4V3ZJTlpZM2puMF9WZXJCZmQwdkRrMTFvWDZpZExLV1ZEOHJFYlh0XzI1SXZTa2dLYm9ueVU3cXlXTWt5T1lUMVd1OGlpRWNTZVZubw?oc=5",
           "source": "afc.com.au",
-          "published": "Fri, 20 Nov 2026 20:10:00 GMT",
+          "published": "Fri, 20 Nov 2026 08:00:00 GMT",
           "description": "Crows 2026 Draft wrap night two: Defensive duo destined for Thebarton&nbsp;&nbsp;afc.com.au"
         },
         {
@@ -930,18 +1065,11 @@
         "description": "마케팅팀 없어도 광고 매출 ‘쑥’…기업 실무까지 뛰어든 플랫폼&nbsp;&nbsp;디지털데일리"
       },
       {
-        "title": "사람 중심 콘텐츠, 브랜드워치 선정 2027년 디지털 마케팅 11대 트렌드 1위 차지 - 지디넷코리아",
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jcFRHS2JFcTJIX2NqS3JHX3NsZzVFQjcxdmZyaXloVW0yQmctMVp4SXhyWXcwNlhhMVBtSF9hNDJCZm1UMEdSQ1dnSVYwOXJTRmg3dWpn?oc=5",
-        "source": "지디넷코리아",
-        "published": "Tue, 24 Nov 2026 16:10:02 GMT",
-        "description": "사람 중심 콘텐츠, 브랜드워치 선정 2027년 디지털 마케팅 11대 트렌드 1위 차지&nbsp;&nbsp;지디넷코리아"
-      },
-      {
-        "title": "내년 AI 마케팅 투자 계획 물었더니, GEO가 1순위 - 디지털 인사이트 DIGITAL iNSIGHT",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd25zU1UwVjRfSWZ5dmdPUGVyNWVKSkZaWDB2Y3hibjctakVrQnUxWjlRVzVxeVFYaC0yTUFfbmhQdF9VWFhtUVFUc0VtdzBEQ2pqZlp5RWJMaDFGX01wRDB0LXJoZ2J4SU81UGxlRUtrRFp6Q182Q1ZpTEwxV0c4THVlWDF3Nm5SVkhLUHJsWl9HbWx1RG5QbktYNC1WdG95QkJfN2JwekE3T3BId1ZQX2JCYzREVzNpUlhnOGtMbzB2Tnk5aXllbFpTRFRiTmZpdjBtSngtaEh2YmdnS0Q2Q0dZOHh6aTdiZWcwYmkxSEFpLTJ5OVBrMjU1QkMxWUFlVjlzRUI4ODh6Zw?oc=5",
-        "source": "디지털 인사이트 DIGITAL iNSIGHT",
-        "published": "Tue, 24 Nov 2026 06:09:56 GMT",
-        "description": "내년 AI 마케팅 투자 계획 물었더니, GEO가 1순위&nbsp;&nbsp;디지털 인사이트 DIGITAL iNSIGHT"
+        "title": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정 - 매드클럽",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSMTRBVWJKNmlhcm1obUh4c1VMMUFIbmJ4VFBjVnNiYlU1NGw0QjlaMHVrSmJKLXVKNVphQXZEbWZ3ckZKMkxObmpXb2NLaS1WaXYyeUZKR1FwMWtPcHNvTTdHbF8tanFULWfSAW5BVV95cUxPc0FNbXBfNGEzM2NoRHBVajc4YjFibUEybmYzaTNPcW5YZjZSMV9YcmxwbFd2N3lqLVJPZFpXR3dSUy1kU1BtRnF6RlNEc3hLZ2wzck0yZC1ER013YWVjWDF5R2d0a09CQ0lQemdNUQ?oc=5",
+        "source": "매드클럽",
+        "published": "Sat, 28 Nov 2026 15:00:00 GMT",
+        "description": "브랜드워치, 2027년 디지털 마케팅 트렌드 1위로 ‘사람 중심 콘텐츠’ 선정&nbsp;&nbsp;매드클럽"
       },
       {
         "title": "[광고로 보는 브랜드 (142)] 삼성전자 vs LG전자- 가전 구독의 승자는? - 네이버 프리미엄콘텐츠",
@@ -949,6 +1077,13 @@
         "source": "네이버 프리미엄콘텐츠",
         "published": "Thu, 26 Nov 2026 01:02:00 GMT",
         "description": "[광고로 보는 브랜드 (142)] 삼성전자 vs LG전자- 가전 구독의 승자는?&nbsp;&nbsp;네이버 프리미엄콘텐츠"
+      },
+      {
+        "title": "인크로스, '2026 유튜브 웍스 어워즈' 베스트 세일즈 부스터 부문 수상 - 브랜드브리프",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IblVzVmxhYVN3c2Ftb0FvRHhldmtrdVNYUFdwSmYtUkFUaDkwZnpQeENOVzAxYUw1ZXY4VnJ6elZPMURpU21PLWd4U09oZ0MtNFc5OEFrMEE2a1JoaUtfVUQtRjVveHg0RjdJSjlsS2F2eG9BQU1zS0loWFB3QQ?oc=5",
+        "source": "브랜드브리프",
+        "published": "Tue, 24 Nov 2026 02:50:40 GMT",
+        "description": "인크로스, '2026 유튜브 웍스 어워즈' 베스트 세일즈 부스터 부문 수상&nbsp;&nbsp;브랜드브리프"
       }
     ]
   }
